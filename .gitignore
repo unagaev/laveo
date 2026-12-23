@@ -7,19 +7,33 @@ __pycache__/
 
 # Local environments
 .env
+.env.*
+!.env.example
 .venv/
 
-# Data
+# Credentials and secrets
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+.streamlit/secrets.toml
 
+# Data
 data/patches/
 data/tiles/
 data/arch/
-data/cache
+data/cache/
 data/outputs/predictions/
 data/outputs/final/
 
 # Models
-ml/models
+ml/models/
 
 # Temporary files
 .tmp_dagster_home_*/
+
+# Additional local and temporary files
+*.log
+.DS_Store

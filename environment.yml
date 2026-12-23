@@ -1,4 +1,4 @@
-name: lavis
+name: laveo
 channels:
   - conda-forge
 dependencies:
