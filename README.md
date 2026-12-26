@@ -50,7 +50,7 @@ data/
 
 Satellite imagery and intermediate processing products are generated during pipeline execution and are not included in the repository.
 
-## 3. Technology*
+## 3. Technology**
 
 - Python 3.11
 - PyTorch
@@ -64,7 +64,7 @@ Satellite imagery and intermediate processing products are generated during pipe
 - Streamlit
 - Folium
 - Sentinel-2 satellite imagery
-* Developed and tested on Win 10. Win 11 may require additional persmissions to install the dependencies
+** Developed and tested on Win 10. Win 11 may require additional persmissions to install the dependencies **
 
 ## 4. Installation
 
