@@ -64,13 +64,12 @@ Satellite imagery and intermediate processing products are generated during pipe
 - Streamlit
 - Folium
 - Sentinel-2 satellite imagery
-#* Developed and tested on Win 10. Win 11 may require additional persmissions to install the dependencies
 
 ## 4. Installation
 
 ### Requirements
 
-- Windows, Linux or macOS.
+- Windows, Linux or macOS (Developed and tested on Win 10. Win 11 may require additional persmissions to install the dependencies)
 - Miniconda or Anaconda.
 - Git.
 - Internet connection for satellite imagery acquisition and dependency installation.
